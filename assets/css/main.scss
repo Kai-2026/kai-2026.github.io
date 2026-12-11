@@ -27,3 +27,8 @@
 .page__footer footer {
   width: 95%;
 }
+
+/* Hide heading anchor icons */
+.page__content .header-link {
+  display: none;
+}
