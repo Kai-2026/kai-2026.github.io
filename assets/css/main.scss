@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -5,17 +6,24 @@
 
 @import "minimal-mistakes";
 
-/* Increase the overall page width */
+/* Widen the entire website */
+#main,
+.masthead__inner-wrap,
+.page__footer footer {
+  max-width: 1600px;
+}
+
+/* Widen the main content area */
 #main {
-  max-width: 1400px;
+  width: 95%;
 }
 
-/* Give the document more horizontal space */
-.page {
-  max-width: 1200px;
+/* Widen the header */
+.masthead__inner-wrap {
+  width: 95%;
 }
 
-/* Allow text to use the available width */
-.page__content {
-  max-width: 100%;
+/* Widen the footer */
+.page__footer footer {
+  width: 95%;
 }
