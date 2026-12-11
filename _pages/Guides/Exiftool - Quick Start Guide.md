@@ -2,19 +2,27 @@
 title: "Exiftool - Quick Start Guide"
 layout: single
 ---
-
-
+<br>
+<br>
+<br>
 ## Purpose
 This guide will walk you through how to use exiftool to view and edit file metadata and then manipulate the files based on the results.
+
 
 ## What is Exiftool?
 Exiftool is an open source software created by Phil Harvey to view and manipulate file metadata.
 For you techies out there who love new gadgets, this tool is a goldmine. Metadata is embedded in almost every file you touch, but most people don’t realize how much it can reveal.
 
-See official website for full documentation and download: https://exiftool.org
+This guide will walk you through the basics of:
+| ----------- | ----------- |
+| [Analyzing Images](##analyzing-images) | [Analyzing PDFs and MP4s](##analyzing-pdfs-and-mp4s) |
+| [Writing Metadata](##writing-metadata) | [Manipulating Metadata](##manipulating-metadata) |
+
+
+
+See official website for full documentation and download: [exiftool.org](https://exiftool.org)
 
 | ----------- | ----------- |
-| Header | Title |
 | Runs on Windows | ✅ |
 | Runs on Mac | ✅ |
 | Runs on Linux | ✅ |
@@ -27,8 +35,8 @@ Exiftool Example Output
 
 
 
-Analyzing Images	Analyzing PDFs and MP4s
-Writing Metadata	Manipulating Metadata
+
+
 
 
 ## Analyzing Images
@@ -50,9 +58,8 @@ This can reveal much more about the image than simply looking at it. It could re
 Note:  'File Modification Date/Time' is a filesystem record and reflects when you downloaded the file, not when it was created. ‘Date/Time Original’ shows the actual time the image was first created.
 
 
+
 ## Analyzing PDFs and MP4s
-
-
 Basic exiftool syntax: exiftool [FILE]
 Example #1: exiftool MyDocument.pdf
 Example #2: exiftool MyVideo.mp4
@@ -124,8 +131,7 @@ This runs through each file in [DIRECTORY], reads the file's flag 'date time ori
 
 
 ## Additional Resources
-
-Exiftool is actively maintained and provides the official documentation at exiftool.org.
+Exiftool is actively maintained and provides the official documentation at [exiftool.org.](https://exiftool.org)
 See also:
 Installing
 Tag Names
