@@ -15,6 +15,7 @@ For you techies out there who love new gadgets, this tool is a goldmine. Metadat
 
 This guide will walk you through the basics of:
 | ----------- | ----------- |
+| ----------- | ----------- |
 | [Analyzing Images](##analyzing-images) | [Analyzing PDFs and MP4s](##analyzing-pdfs-and-mp4s) |
 | [Writing Metadata](##writing-metadata) | [Manipulating Metadata](##manipulating-metadata) |
 
