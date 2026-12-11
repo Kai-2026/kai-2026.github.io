@@ -20,7 +20,10 @@ This guide will walk you through the basics of:
 | [Analyzing Images](#analyzing-images) | [Analyzing PDFs and MP4s](#analyzing-pdfs-and-mp4s) |
 | [Writing Metadata](#writing-metadata) | [Manipulating Metadata](#manipulating-metadata) |
 
+
+
 See official website for full documentation and download: [exiftool.org](https://exiftool.org)
+
 
 | | |
 | ----------- | ----------- |
@@ -35,7 +38,9 @@ Exiftool Example Output
 
 
 
-
+<br>
+<br>
+<br>
 
 
 
