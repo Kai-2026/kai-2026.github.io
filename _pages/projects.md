@@ -24,7 +24,7 @@ short description
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
 ## Guides
-[<img src="path/to/image.png">](/guides.md)
+[<img src="path/to/image.png">](guides.md)
 
 ## reports
 [<img src="path/to/image.png">](https://link-to-your-URL/)
