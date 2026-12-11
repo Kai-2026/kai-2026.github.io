@@ -1,4 +1,4 @@
-# Exiftool - Quick Start Guide
+
 
 ## Purpose
 This guide will walk you through how to use exiftool to view and edit file metadata and then manipulate the files based on the results.
@@ -9,7 +9,7 @@ For you techies out there who love new gadgets, this tool is a goldmine. Metadat
 
 See official website for full documentation and download: https://exiftool.org
 
-<!-- | ----------- | ----------- | --> 
+| ----------- | ----------- |
 | Header | Title |
 | Runs on Windows | ✅ |
 | Runs on Mac | ✅ |
