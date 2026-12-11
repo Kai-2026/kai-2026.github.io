@@ -28,7 +28,8 @@
   width: 95%;
 }
 
-/* Hide heading anchor icons */
-.page__content .header-link {
-  display: none;
+
+/* Hide heading permalink icons */
+a.header-link {
+  display: none !important;
 }
