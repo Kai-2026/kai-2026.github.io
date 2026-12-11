@@ -29,15 +29,3 @@
 }
 
 
-/* Hide heading permalink icons */
-a.header-link,
-a.header-link::before,
-a.header-link i,
-a.header-link i::before {
-  display: none !important;
-}
-
-
-body {
-  background-color: red !important;
-}
