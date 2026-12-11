@@ -1,0 +1,21 @@
+---
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes";
+
+/* Increase the overall page width */
+#main {
+  max-width: 1400px;
+}
+
+/* Give the document more horizontal space */
+.page {
+  max-width: 1200px;
+}
+
+/* Allow text to use the available width */
+.page__content {
+  max-width: 100%;
+}
