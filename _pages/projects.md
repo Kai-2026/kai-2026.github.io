@@ -23,6 +23,9 @@ short description
 ## scripts
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
+## Guides
+[<img src="path/to/image.png">](https://link-to-your-URL/)
+
 ## reports
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
