@@ -14,15 +14,15 @@ Exiftool is an open source software created by Phil Harvey to view and manipulat
 For you techies out there who love new gadgets, this tool is a goldmine. Metadata is embedded in almost every file you touch, but most people don’t realize how much it can reveal.
 
 This guide will walk you through the basics of:
-| ----------- | ----------- |
-| ----------- | ----------- |
-| [Analyzing Images](##analyzing-images) | [Analyzing PDFs and MP4s](##analyzing-pdfs-and-mp4s) |
-| [Writing Metadata](##writing-metadata) | [Manipulating Metadata](##manipulating-metadata) |
 
-
+| | |
+| ----------- | ----------- |
+| [Analyzing Images](#analyzing-images) | [Analyzing PDFs and MP4s](#analyzing-pdfs-and-mp4s) |
+| [Writing Metadata](#writing-metadata) | [Manipulating Metadata](#manipulating-metadata) |
 
 See official website for full documentation and download: [exiftool.org](https://exiftool.org)
 
+| | |
 | ----------- | ----------- |
 | Runs on Windows | ✅ |
 | Runs on Mac | ✅ |
