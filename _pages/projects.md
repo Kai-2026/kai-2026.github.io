@@ -8,25 +8,25 @@ image to click on to take to project
 short description
 
 
-## penetration-testing
+## Penetration-testing
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
-## digital-forensics
+## Digital-forensics
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
-## detection-engineering
+## Detection-engineering
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
-## incident-response
+## Incident-response
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
-## scripts
+## Scripts
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
 ## Guides
 [<img src="path/to/image.png">](guides.md)
 
-## reports
+## Reports
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
 
