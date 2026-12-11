@@ -1,3 +1,7 @@
+---
+title: "Exiftool - Quick Start Guide"
+layout: single
+---
 
 
 ## Purpose
