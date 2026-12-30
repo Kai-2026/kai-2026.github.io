@@ -1,3 +1,8 @@
+---
+title: "Securing the Network:"
+---
+
+
 ## [Configuring the Router]({% link _pages/SecuringTheNetwork/SecuringTheNetwork.m %})
 [<img src="path/to/image.png">]({% link  _pages/SecuringTheNetwork/SecuringTheNetwork.m %})
 
