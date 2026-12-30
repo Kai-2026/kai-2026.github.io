@@ -7,6 +7,8 @@ title: "Projects"
 image to click on to take to project
 short description
 
+## Securing the Network
+[<img src="path/to/image.png">](https://link-to-your-URL/)
 
 ## Penetration-testing
 [<img src="path/to/image.png">](https://link-to-your-URL/)
