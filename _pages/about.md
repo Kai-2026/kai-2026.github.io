@@ -3,4 +3,4 @@ permalink: /about/
 title: "About"
 ---
 
-Welcome to my security lab! I’m a security enthusiast and love to be creative learning new things. This webpage is where I document my learning and projects.
+Welcome to my security lab! I’m a security enthusiast, I love learning new things, and inventing creative solutions. This website is where I document my learning and projects.
