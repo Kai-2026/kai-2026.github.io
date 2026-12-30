@@ -25,7 +25,7 @@ short description
 ## Scripts
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
-## Guides
+## [Guides]({% link _pages/Guides/guides.md %})
 [<img src="path/to/image.png">](guides.md)
 
 ## Reports
