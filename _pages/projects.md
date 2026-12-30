@@ -26,7 +26,7 @@ short description
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
 ## [Guides]({% link _pages/Guides/guides.md %})
-[<img src="path/to/image.png">](_pages/Guides/guides.md)
+[<img src="path/to/image.png">]({% link _pages/Guides/guides.md %})
 
 ## Reports
 [<img src="path/to/image.png">](https://link-to-your-URL/)
