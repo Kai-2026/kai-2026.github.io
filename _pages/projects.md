@@ -7,7 +7,7 @@ title: "Projects"
 image to click on to take to project
 short description
 
-## Securing the Network
+## [Securing The Network]({% link _pages/SecuringTheNetwork/SecuringTheNetwork.md %})
 [<img src="path/to/image.png">](https://link-to-your-URL/)
 
 ## Penetration-testing
