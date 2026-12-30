@@ -7,4 +7,4 @@ My lab consists of a network of virtual machines, representing a simple business
 
 <img src="{{ '/assets/images/Security Lab Network.jpg' | /images/Security Lab Network.jpg }}" 
      alt="Lab Network" 
-     width="400">
+     width="1000">
