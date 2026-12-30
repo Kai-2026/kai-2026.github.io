@@ -8,7 +8,7 @@ image to click on to take to project
 short description
 
 ## [Securing The Network]({% link _pages/SecuringTheNetwork/SecuringTheNetwork.md %})
-[<img src="path/to/image.png">](https://link-to-your-URL/)
+[<img src="path/to/image.png">]({% link  _pages/SecuringTheNetwork/SecuringTheNetwork.m %})
 
 ## Penetration-testing
 [<img src="path/to/image.png">](https://link-to-your-URL/)
